@@ -1,1 +1,1 @@
-AI-powered WiFi & Bluetooth threat detection using signal metadata and machine learning. 
+Wireless Signal Intelligence System (WSIS) — an academic project that detects and classifies potential threats in nearby WiFi and Bluetooth signals using machine learning. Analyzes signal metadata only (no encrypted content decoding). Stack: FastAPI, scikit-learn, SQLite, Streamlit.
